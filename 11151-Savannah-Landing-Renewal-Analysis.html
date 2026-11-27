@@ -1,0 +1,164 @@
+<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>11151 Savannah Landing Circle — Renewal Rental Analysis</title><style>
+:root{
+  --teal:#008C82; --teal-deep:#006B63; --teal-wash:#E8F4F2;
+  --gold:#C9A227; --gold-wash:#FBF5E3;
+  --ink:#1F1F1F; --ink-strong:#0F0F0F; --muted:#5A5651;
+  --paper:#FFFFFF; --page:#F6F7F6; --line:#DCDFDD; --card:#FFFFFF;
+  --charcoal:#1A1A1A; --warn:#9A3B2E; --warn-wash:#FBEDEA;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --teal:#2BB3A8; --teal-deep:#5FCFC5; --teal-wash:#12302D;
+    --gold:#D9B74A; --gold-wash:#2E2814;
+    --ink:#E6E4E0; --ink-strong:#FFFFFF; --muted:#A8A39C;
+    --paper:#1B1D1C; --page:#121413; --line:#333836; --card:#1F2221;
+    --charcoal:#0C0D0D; --warn:#E59484; --warn-wash:#33201C;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --teal:#2BB3A8; --teal-deep:#5FCFC5; --teal-wash:#12302D;
+  --gold:#D9B74A; --gold-wash:#2E2814;
+  --ink:#E6E4E0; --ink-strong:#FFFFFF; --muted:#A8A39C;
+  --paper:#1B1D1C; --page:#121413; --line:#333836; --card:#1F2221;
+  --charcoal:#0C0D0D; --warn:#E59484; --warn-wash:#33201C;
+  color-scheme: dark;
+}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--page);color:var(--ink);font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:400;font-size:17px;line-height:1.65}
+img{max-width:100%;display:block}
+b,strong{font-weight:600;color:var(--ink-strong)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;color:var(--ink-strong);line-height:1.15;margin:0}
+h2{font-size:clamp(30px,4.4vw,40px);font-weight:600;margin-bottom:18px}
+h3{font-size:24px;font-weight:600;margin:28px 0 10px}
+p{margin:0 0 16px}
+.wrap{max-width:900px;margin:0 auto;background:var(--paper)}
+.pad{padding:0 clamp(20px,5vw,56px)}
+
+/* masthead */
+.mast{background:var(--charcoal);color:#fff;padding:22px clamp(20px,5vw,56px);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:3px solid var(--teal)}
+.brand{display:flex;align-items:center;gap:12px;font-size:15px;letter-spacing:.04em;color:#D8D6D2}
+.mono{width:38px;height:38px;border-radius:50%;background:#008C82;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#fff;font-weight:600}
+.issue{font-size:14px;color:#BDB9B3;text-align:right;line-height:1.5}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:0;border-bottom:1px solid var(--line)}
+.hero-text{padding:40px clamp(20px,5vw,56px) 36px}
+.kicker{color:var(--teal);font-weight:500;font-size:15px;margin-bottom:10px}
+.hero h1{font-size:clamp(40px,6vw,58px);font-weight:600;margin-bottom:12px}
+.addr{color:var(--muted);font-size:15.5px;line-height:1.55}
+.hero-img{min-height:280px;background-size:cover;background-position:center}
+@media (max-width:720px){.issue{text-align:left}.hero{grid-template-columns:1fr}.hero-img{min-height:240px;order:-1}}
+
+/* recommendation */
+.stand{padding-top:40px;padding-bottom:8px}
+.rec{margin:22px 0 8px;border:1px solid var(--teal);border-radius:14px;overflow:hidden}
+.rec-top{background:var(--teal);color:#fff;padding:14px 22px;font-size:15px;font-weight:500}
+.rec-body{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:24px 22px;background:var(--teal-wash)}
+.rec-col{text-align:center}
+.rec-lbl{font-size:14px;color:var(--muted);margin-bottom:2px}
+.rec-num{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,7vw,58px);font-weight:700;line-height:1;color:var(--ink-strong)}
+.rec-num.old{color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px;font-weight:600}
+.rec-arrow{font-size:30px;color:var(--teal)}
+.rec-foot{padding:14px 22px;font-size:15px;border-top:1px solid var(--line);background:var(--paper)}
+@media (max-width:520px){.rec-body{grid-template-columns:1fr;}.rec-arrow{transform:rotate(90deg);justify-self:center}}
+
+/* sections */
+section{padding-top:44px;padding-bottom:12px;border-top:1px solid var(--line);margin-top:28px}
+.secno{color:var(--gold);font-weight:600;font-size:14px;margin-bottom:6px}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 26px}
+.tile{border:1px solid var(--line);border-radius:12px;padding:16px 14px;background:var(--card)}
+.tile .n{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:700;line-height:1;color:var(--teal-deep)}
+.tile .l{font-size:14.5px;color:var(--muted);margin-top:6px;line-height:1.35}
+@media (max-width:640px){.tiles{grid-template-columns:repeat(2,1fr)}}
+
+/* tables */
+.tbl{overflow-x:auto;margin:6px 0 8px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;min-width:520px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--page);font-weight:600;color:var(--ink-strong);font-size:14.5px}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.hl td{background:var(--teal-wash)}
+tr.gold td{background:var(--gold-wash)}
+.cap{font-size:14px;color:var(--muted);margin:6px 2px 18px}
+
+/* callout */
+.note{border-left:3px solid var(--gold);background:var(--gold-wash);padding:16px 20px;border-radius:0 10px 10px 0;margin:20px 0}
+.note.teal{border-left-color:var(--teal);background:var(--teal-wash)}
+.note p:last-child{margin-bottom:0}
+
+/* ladder */
+.ladder{margin:12px 0 28px;border:1px solid var(--line);border-radius:14px;padding:20px 18px 10px;background:var(--card)}
+.ladder h4{font-family:'Jost',sans-serif;font-size:15px;font-weight:600;margin:0 0 12px;color:var(--ink-strong)}
+.rung{display:grid;grid-template-columns:150px 1fr 72px;align-items:center;gap:10px;margin-bottom:9px;font-size:14.5px}
+.rung .nm{color:var(--ink);line-height:1.25}
+.rung .nm small{display:block;color:var(--muted);font-size:12.5px}
+.bar{height:16px;border-radius:8px;background:var(--line);position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:8px;background:#9FB7B4}
+.bar i.lsd{background:var(--muted)}
+.bar i.cur{background:var(--warn)}
+.bar i.new{background:var(--teal)}
+.rung .v{text-align:right;font-weight:600;color:var(--ink-strong)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:12px 0 4px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+@media (max-width:520px){.rung{grid-template-columns:110px 1fr 60px}}
+
+/* comp cards */
+.comps{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:10px 0 18px}
+.cc{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.cc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cc-b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cc-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.cc-a{font-weight:600;color:var(--ink-strong);font-size:16.5px;line-height:1.3}
+.cc-p{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--ink-strong);white-space:nowrap;line-height:1}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 10px;border-radius:20px;background:var(--teal-wash);color:var(--teal-deep);width:max-content}
+.pill.lsd{background:var(--page);color:var(--muted);border:1px solid var(--line)}
+.cc-f{font-size:14px;color:var(--muted);line-height:1.45}
+.cc-n{font-size:14.5px;line-height:1.5;margin-top:4px}
+@media (max-width:640px){.comps{grid-template-columns:1fr}}
+
+/* details */
+details{border:1px solid var(--line);border-radius:12px;margin:14px 0 20px;background:var(--card)}
+summary{cursor:pointer;padding:14px 18px;font-weight:600;color:var(--teal-deep);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;font-weight:400;color:var(--teal)}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:12px}
+.dbody{padding:4px 18px 18px}
+
+/* summary list */
+ul.sum{padding-left:20px;margin:0 0 16px}
+ul.sum li{margin-bottom:9px}
+ul.plain{padding-left:20px}
+ul.plain li{margin-bottom:8px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 22px}
+.step{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--card)}
+.step .when{font-size:13.5px;color:var(--muted)}
+.step .what{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:var(--ink-strong);line-height:1.1;margin:4px 0 6px}
+.step.now{border-color:var(--teal);background:var(--teal-wash)}
+.step p{font-size:14.5px;margin:0;line-height:1.5}
+@media (max-width:640px){.steps{grid-template-columns:1fr}}
+
+footer{margin-top:44px;background:var(--charcoal);color:#CFCBC5;padding:30px clamp(20px,5vw,56px) 34px;font-size:14px;line-height:1.6;border-top:3px solid var(--teal)}
+footer .sig{font-family:'Cormorant Garamond',serif;font-size:22px;color:#E3C35C;margin-bottom:10px;font-style:italic}
+footer b{color:#fff}
+footer a{color:#7FD3CB}
+footer .fine{color:#9C978F;font-size:12.5px;margin-top:14px}
+@media print{body{background:#fff}.wrap{max-width:none}details{break-inside:avoid}details>*{display:block}}
+ .wrap{max-width:1080px}.tile .n{font-size:36px}table{font-size:14px}th,td{padding:10px} @media print{body{font-size:10pt;line-height:1.4;background:white}.wrap{max-width:none}.pad{padding-left:22px;padding-right:22px}.hero-text{padding:24px 22px}.hero h1{font-size:32pt}h2{font-size:23pt;break-after:avoid}h3{break-after:avoid}section{padding-top:18px;margin-top:18px}.rec,.tiles,.note,tr{break-inside:avoid}thead{display:table-header-group}.tbl{overflow:visible}table{min-width:0;font-size:9pt}th,td{padding:7px}.cap,footer .fine{font-size:8pt}.tile .n{font-size:25px}footer{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4;margin:12mm}}</style></head><body><div class="wrap"><header class="mast"><div class="brand"><span class="mono">V</span>Verandah Properties, LLC</div><div class="issue">Renewal Rental Analysis<br>November 27, 2026</div></header>
+<div class="hero" style="display:block"><div class="hero-text"><div class="kicker">Resident retention · Owner advisement</div><h1>11151 Savannah<br>Landing Circle</h1><div class="addr">Orlando, FL 32832<br>Townhome · Built 2013 · 3 bedrooms · 2½ bathrooms<br>1,601 sq. ft. · One-car garage</div></div></div>
+<div class="pad stand"><h2>Keep the reliable income in place</h2><p>We recommend offering the existing tenants a <strong>12-month renewal at $2,155 per month, with no increase.</strong> Their good payment history and the nearby rental evidence favor retaining them at the current rate.</p><div class="rec"><div class="rec-top">Our renewal recommendation</div><div class="rec-body"><div class="rec-col"><div class="rec-lbl">Current monthly rent</div><div class="rec-num">$2,155</div></div><div class="rec-arrow">→</div><div class="rec-col"><div class="rec-lbl">Recommended renewal rent</div><div class="rec-num">$2,155</div></div></div><div class="rec-foot"><strong>12-month term · $0 increase · $25,860 annual scheduled base rent</strong><br>Subject to owner approval and an executed renewal.</div></div><p style="margin-top:20px">The objective is to protect dependable income and avoid unnecessary vacancy and turnover costs. The current rent is competitive with both recent leases and an active listing of almost the same size.</p></div>
+<section class="pad"><div class="secno">01 · Same-community evidence</div><h2>What the rental data shows</h2><div class="tiles"><div class="tile"><div class="n">$2,229</div><div class="l">Average of five completed leases</div></div><div class="tile"><div class="n">$2,250</div><div class="l">Median of five completed leases</div></div><div class="tile"><div class="n">$2,195</div><div class="l">Median of three November leases</div></div><div class="tile"><div class="n">$2,150</div><div class="l">Asking rent for a 1,592 sq. ft. alternative</div></div></div><p>The supplied CMA contains five completed leases and four active listings in Savannah Landings. All nine detail sheets identify unfurnished townhomes with three bedrooms, two full bathrooms and one half bathroom. The garage fields show one space; the parking description for 11191 warrants clarification.</p><p>November's three completed leases range from <strong>$2,100 to $2,250</strong>. Those recent results receive more weight than the two August leases at $2,300. The current $2,155 rent is only <strong>$40 below the November median</strong> and $5 above the closest-sized active alternative.</p><p class="cap">Figures reflect the supplied MLS snapshot dated November 27, 2026. Asking rents and completed lease rents are analyzed separately. Sample medians are descriptive, not an appraisal of the subject.</p></section>
+<section class="pad"><div class="secno">02 · Completed leases</div><h2>What renters actually agreed to pay</h2><div class="tbl"><table><thead><tr><th>Address</th><th>Sq. ft.</th><th>Leased rent</th><th>Leased date</th><th>CDOM</th><th>Comparison notes</th></tr></thead><tbody><tr><td><strong>10709</strong> Savannah Landing Cir</td><td>1,626</td><td class="r">$2,250</td><td>Nov. 26, 2026</td><td>86</td><td>Close size and age match; laminate upstairs and rear green-space view. Most recent lease.</td></tr><tr><td><strong>11217</strong> Savannah Landing Cir</td><td>1,699</td><td class="r">$2,195</td><td>Nov. 1, 2026</td><td>38</td><td>Freshly painted. Advertised $500 off the first month; whether granted is unconfirmed.</td></tr><tr><td><strong>11191</strong> Savannah Landing Cir</td><td>1,778</td><td class="r">$2,100</td><td>Nov. 17, 2026</td><td>105</td><td>Larger home; no carpet advertised. Garage field says one space, but remarks mention designated parking—verify garage access before treating as fully equivalent.</td></tr><tr><td><strong>10713</strong> Savannah Landing Cir</td><td>1,593</td><td class="r">$2,300</td><td>Aug. 29, 2026</td><td>28</td><td>Near-identical size; end unit. Earlier lease carries less weight than November results.</td></tr><tr><td><strong>11213</strong> Savannah Landing Cir</td><td>1,834</td><td class="r">$2,300</td><td>Aug. 15, 2026</td><td>36</td><td>233 sq. ft. larger; laminate upstairs and nature-reserve outlook. Earlier lease.</td></tr></tbody></table></div><p class="cap">All addresses are on Savannah Landing Circle, Orlando, FL 32832. All five leased homes were built in 2013. CDOM is cumulative days on market, not verified vacant days. Figures above use the recorded leased price rather than the asking price.</p><h3>Most relevant comparisons</h3><p><strong>10709 is a particularly useful match:</strong> it is only 25 square feet larger and leased November 26 for $2,250 after 86 cumulative days on market. This supports a potential higher replacement rent, but also illustrates why it is not equivalent to a renewal with a known payer already in place.</p><p><strong>11217 leased for $2,195:</strong> it is 98 square feet larger and advertised a $500 first-month concession. If granted on a 12-month lease, that concession would reduce effective monthly rent to approximately $2,153. The supplied documents do not confirm it was granted, so the reported lease remains $2,195 in our statistics.</p><p><strong>11191 leased for $2,100:</strong> it provides a lower recent benchmark, although its larger floor plan and inconsistent garage/parking description limit its use as an exact substitute.</p></section>
+<section class="pad"><div class="secno">03 · Active alternatives</div><h2>What the tenants could consider</h2><div class="tbl"><table><thead><tr><th>Address</th><th>Sq. ft. / year</th><th>Asking rent</th><th>CDOM</th><th>Relevant details</th></tr></thead><tbody><tr><td><strong>11048</strong> Savannah Landing Cir</td><td>1,592<br><small>2012</small></td><td class="r">$2,150</td><td>106</td><td>Cable and internet included; very close size match.</td></tr><tr><td><strong>10831</strong> Savannah Landing Cir</td><td>1,517<br><small>2010</small></td><td class="r">$2,100</td><td>4</td><td>Corner unit; cable and internet included. Advertised availability February 15, 2027.</td></tr><tr><td><strong>10797</strong> Savannah Landing Cir</td><td>1,626<br><small>2013</small></td><td class="r">$2,333</td><td>179</td><td>Cable and internet included. Long marketing period; asking rent is not a completed lease.</td></tr><tr><td><strong>11155</strong> Savannah Landing Cir</td><td>1,645<br><small>2013</small></td><td class="r">$2,450</td><td>86</td><td>Fresh paint, new carpet and conservation view. Asking rent is not a completed lease.</td></tr></tbody></table></div><p class="cap">Active listings are competition, not proof of achievable rent. Availability and advertised terms should be reconfirmed before a tenant or owner relies on them.</p><p><strong>11048 is the strongest immediate pricing caution.</strong> At 1,592 square feet, it is just nine square feet smaller than the subject and asks $2,150 with cable and internet included. Its 106 cumulative marketing days also show that even this asking price has not yet produced a reported lease in the supplied snapshot.</p><p><strong>10831 is a timing-dependent alternative.</strong> Its February 15, 2027 availability may or may not align with the tenants' lease expiration, which has not yet been provided.</p><p>The $2,333 and $2,450 listings have accumulated 179 and 86 marketing days. We would not use those higher asking rents to justify an increase for reliable existing tenants.</p></section>
+<section class="pad"><div class="secno">04 · Retention economics</div><h2>A small increase can be easy to lose</h2><div class="tbl"><table><thead><tr><th>Illustrative option</th><th>Annual scheduled rent</th><th>Annual gain over renewal</th><th>Vacancy that offsets the gain*</th></tr></thead><tbody><tr class="hl"><td><strong>Renew at $2,155</strong></td><td>$25,860</td><td>—</td><td>—</td></tr><tr><td>Seek $2,200</td><td>$26,400</td><td>$540</td><td>About 7.5 days</td></tr><tr><td>Seek $2,250</td><td>$27,000</td><td>$1,140</td><td>About 15.4 days</td></tr></tbody></table></div><p>*Daily rent is annual scheduled rent divided by 365. At $2,200, $540 ÷ ($26,400 ÷ 365) = 7.5 days; at $2,250, $1,140 ÷ ($27,000 ÷ 365) = 15.4 days.</p><p>These comparisons exclude cleaning, repairs, leasing expenses and other turnover costs. Those expenses would make retaining a reliable resident more valuable. They are illustrations, not predictions that an increase would cause the tenants to leave or that a replacement would take a particular time to secure.</p><div class="note teal"><p><strong>Our judgment:</strong> The limited additional income from a modest increase does not justify creating avoidable renewal friction when the existing rent is already supported by nearby alternatives and the tenants pay reliably.</p></div></section>
+<section class="pad"><div class="secno">05 · Owner decision</div><h2>Offer a stable renewal</h2><p><strong>Approve a 12-month renewal at $2,155 per month.</strong> Once approved, the team should confirm the lease expiration and applicable renewal timeline, communicate the offer promptly, and follow through to execution before the current lease ends.</p><p>This recommendation reflects the tenants' confirmed good payment history. Property-care condition, inspection findings and any material lease-compliance concerns should be checked before finalizing; good payment history alone does not establish those items.</p><p>We have used qualitative comparisons for size, recency, features and rental inclusions rather than unsupported dollar adjustments. The subject's finish level and included services have not been verified, so we have not assigned a premium for them.</p></section>
+<footer><div class="sig">Local Expertise. Long-Term Protection.</div><strong style="color:white">Verandah Properties, LLC</strong><br>Prepared by Pamela Syvertson · Owner &amp; Broker<p class="fine">Sources: Quick CMA7384.pdf, Market Analysis Summary dated November 27, 2026 at 6:40 a.m.; 360_Property_View5701.pdf, corresponding Stellar MLS detail sheets. Subject address, specifications, $2,155 current rent and good payment history were supplied by Pamela. No independent inspection or verification of concessions was performed. This is a rental-market opinion and renewal recommendation, not an appraisal or guarantee of future performance. Base rents exclude any separate resident fees. No tenant-identifying information is included.</p></footer></div></body></html>
